@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>head</title>
+         <style>
+           body
+           {display: flex;
+            flex-direction: row;
+            align-items: center;
+            background-color: black;
+            color: azure;
+            font-size: 30px;
+           }
+            .parent
+            {
+                position:relative;
+                margin:auto;
+                width:600px;
+                height: 20px;
+                margin-left: 80px;
+                background: transparent;
+                border: 2px solid azure;
+                border-radius: 10px;
+            }
+
+           .search
+           { position: absolute;
+             top: 0;
+             left: 0;
+             width: 100%;
+             height: 100%;
+             z-index: -1;              
+           }
+
+            .search:hover
+            {
+                z-index:  -1;
+            }
+           input
+           {
+            border: 2px solid rgb(40,40,40);
+            border-radius: 10px;
+            background-color: rgb(40,40,40);
+            color:azure;
+            width:90%;
+            height: 80%;
+            position: absolute;
+           }
+        </style>
+    </head>
+    <body>
+        
+        <img src="YT.jpg" width="50PX" height="38PX">
+        &ensp; YouTube Trending
+        <div class="parent">
+        <img class="search" src="yt_search.png" alt="yt search dark mode">
+        <input type="search" placeholder="Trending music" >
+        </div>
+    </body>
+</html>
